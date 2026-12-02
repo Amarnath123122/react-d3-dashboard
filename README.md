@@ -2,6 +2,30 @@
 
 A responsive dashboard with five interactive, reusable D3 charts — line, bar, donut, tidy tree and scatter plot — built with React, strict TypeScript, Tailwind CSS and D3 v7.
 
+## Screenshots
+
+Captured from the production build (`npm run build && npm run preview`).
+
+| Desktop (1400px) | Tablet (820px) | Mobile (390px) |
+| --- | --- | --- |
+| ![Desktop dashboard](docs/screenshots/01-dashboard-desktop.png) | ![Tablet dashboard](docs/screenshots/02-dashboard-tablet.png) | ![Mobile dashboard](docs/screenshots/03-dashboard-mobile.png) |
+
+**Interactions**
+
+| Line chart: hover tooltip and active point | Bar chart: keyboard focus highlight |
+| --- | --- |
+| ![Line chart tooltip](docs/screenshots/04-line-tooltip.png) | ![Bar chart focus](docs/screenshots/05-bar-focus-tooltip.png) |
+| **Donut chart: segment tooltip with value and %** | **Scatter plot: tooltip with ID, spend, revenue, channel** |
+| ![Donut tooltip](docs/screenshots/06-donut-tooltip.png) | ![Scatter tooltip](docs/screenshots/07-scatter-tooltip.png) |
+
+**Tidy tree with Product and Operations collapsed**
+
+![Tree collapsed](docs/screenshots/08-tree-collapsed.png)
+
+**Accessible data table alternative**
+
+![Data table](docs/screenshots/09-accessible-data-table.png)
+
 ## Prerequisites
 
 - Node.js **18 or newer** (tested on 18.19)
